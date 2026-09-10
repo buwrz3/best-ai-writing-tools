@@ -69,6 +69,11 @@ What sets it apart is the direct SEO integration with keyword research tools lik
 ---
 
 ## **[Grammarly](https://grammarly.com)**
+## **[ResumeAI](https://withresumeai.com/)**
+
+Free ATS checker and AI resume builder — 3 checks/day anonymous, 10/day with a free account. Includes State of ATS 2026 (738 employers, Workday 37.9%).
+
+
 
 The trusted writing assistant that catches mistakes, adjusts tone, and now generates content with AI.
 
